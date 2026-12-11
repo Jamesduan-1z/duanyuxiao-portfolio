@@ -76,13 +76,13 @@
   });
 })();
 
-// AR 按钮：iOS 用 Quick Look，非 iOS 设备点击时给出提示
+// AR 按钮：仅真 iOS Safari 用 Quick Look，其余设备点击时给出提示
 (function () {
   var arLink = document.querySelector('a.ar-btn');
   if (!arLink) return;
-  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
-              (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  if (isIOS) return;
+  var isIOSDevice = /iPad|iPhone|iPod/.test(navigator.userAgent);
+  var isChromium = !!window.chrome || /Edg|Edge|Chrome|CriOS|OPR/.test(navigator.userAgent);
+  if (isIOSDevice && !isChromium) return; // 真 iOS Safari 保留 rel="ar" Quick Look
   arLink.addEventListener('click', function (e) {
     e.preventDefault();
     var box = arLink.closest('.model-ar');
