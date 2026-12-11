@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>段宇潇 Duan Yuxiao · 互动艺术与科技 作品集</title>
+  <meta name="description" content="段宇潇 · ATB507 互动艺术与科技 · 香港岭南大学 · 技术×艺术×文化 在线作品集" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- 导航 -->
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="#top">
+      <span class="logo-mark">DY</span>
+      <span class="logo-text">段宇潇<span class="logo-en">/ DUAN YUXIAO</span></span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">关于</a>
+      <a href="#works">作品</a>
+      <a href="#models">3D 作品</a>
+      <a href="#process">设计过程</a>
+      <a href="#summary">作品说明</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <h1 class="hero-title" data-reveal>
+      <span class="accent">ATB507</span> · 互动艺术与科技 · 香港岭南大学
+    </h1>
+    <p class="hero-sub" data-reveal>在线作品集 · 系列实践作业整合呈现</p>
+    <p class="hero-name" data-reveal>段宇潇 <span class="hero-name-en">Duan Yuxiao</span></p>
+    <div class="hero-meta" data-reveal>
+      <span class="chip">课程 ATB507</span>
+      <span class="chip">互动艺术与科技</span>
+      <span class="chip">Lingnan University</span>
+    </div>
+    <a class="hero-cta" href="#works" data-reveal>查看作品 <span class="arrow">↓</span></a>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about">
+    <div class="section-head" data-reveal>
+      <span class="section-index">01</span>
+      <h2 class="section-title">关于本作品集</h2>
+    </div>
+    <div class="about-grid" data-reveal>
+      <p class="about-text">
+        本作品集围绕课程核心主题「互动艺术与科技」，将系列实践作业整合为
+        <strong>技术 + 艺术 + 文化</strong> 一体的在线呈现。以互动游戏为主要载体，
+        探索数字媒介下的人机交互、视觉表达与文化叙事。
+      </p>
+      <ul class="about-list">
+        <li><span class="dot"></span>作品成品 · 在线可浏览 / 可播放</li>
+        <li><span class="dot"></span>设计过程 · 用户洞察 / 草图 / 交互逻辑</li>
+        <li><span class="dot"></span>200 字说明 · 创作主旨与思考</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section class="section" id="works">
+    <div class="section-head" data-reveal>
+      <span class="section-index">02</span>
+      <h2 class="section-title">作品</h2>
+    </div>
+
+    <article class="work-card" data-reveal>
+      <div class="work-media">
+        <div class="work-placeholder">
+          <p class="placeholder-title">逃离 M+</p>
+          <p class="placeholder-sub">Unity · 第一人称波次生存</p>
+          <span class="placeholder-badge">Windows 试玩版 · 点击下载</span>
+        </div>
+      </div>
+      <div class="work-body">
+        <span class="work-tag">Unity · 波次生存</span>
+        <h3 class="work-title">逃离 M+ · Last Exit</h3>
+        <p class="work-desc">
+          在 M+ 广场打退五波卡通僵尸，再走进绿色撤离区即可获胜。
+          试玩包为 Windows 版，下载解压后双击 LastExit.exe 即可运行（无需安装 Unity）。
+        </p>
+        <ul class="work-controls">
+          <li><span>移动</span>WASD · 冲刺 Shift · 视角 鼠标</li>
+          <li><span>战斗</span>射击 左键 · 瞄准 右键 · 换弹 R</li>
+          <li><span>系统</span>暂停 Esc · 状态 Tab · 升级 1/2/3</li>
+        </ul>
+        <div class="work-meta">
+          <span>类型：游戏 / 交互作品</span>
+          <span>引擎：Unity</span>
+          <span>Windows 版 · 本地运行</span>
+        </div>
+        <div class="work-actions">
+          <a class="download-btn" href="game/LastExit-demo.zip" download>↓ 下载试玩包</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 3D 作品 -->
+  <section class="section" id="models">
+    <div class="section-head" data-reveal>
+      <span class="section-index">03</span>
+      <h2 class="section-title">3D 作品</h2>
+    </div>
+    <p class="block-text" data-reveal>以下 3D 模型可拖动旋转、滚轮缩放、右键平移，直接在网页内预览。</p>
+    <div class="model-grid" data-reveal>
+      <article class="model-card">
+        <model-viewer class="model-viewer" src="assets/models/model-b.glb" alt="钢铁侠 3D 模型" camera-controls auto-rotate rotation-per-second="24deg" exposure="1.1" shadow-intensity="1" camera-orbit="0deg 78deg auto"></model-viewer>
+        <div class="model-info">
+          <h3 class="model-name">钢铁侠战甲</h3>
+          <span class="model-meta">GLB · 3.6 万顶点 · 可旋转/缩放</span>
+        </div>
+      </article>
+      <article class="model-card">
+        <div class="model-ar">
+          <p class="model-ar-name">钢铁侠飞踢</p>
+          <p class="model-ar-sub">USDZ · AR 模型</p>
+          <a class="ar-btn" rel="ar" href="assets/models/ironman-kick.usdz">在 iOS 上查看 AR ↗</a>
+        </div>
+        <div class="model-info">
+          <h3 class="model-name">钢铁侠飞踢</h3>
+          <span class="model-meta">USDZ · iOS AR 预览</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 设计过程 -->
+  <section class="section" id="process">
+    <div class="section-head" data-reveal>
+      <span class="section-index">04</span>
+      <h2 class="section-title">设计过程</h2>
+    </div>
+
+    <!-- 创作初衷 & 用户洞察 -->
+    <div class="process-block" data-reveal>
+      <h3 class="block-title">创作初衷 · 用户洞察</h3>
+      <p class="block-lead">文化空间正在被拍成一张张照片：“到过”变成了“拍到”。</p>
+      <p class="block-text">我们想用游戏把“看”还原成“经历”——用身体走、用时间换。所以选了 M+ 的广场：一条能走完、也能被记住的动线。让地标从背景，变成记忆的入口。</p>
+      <div class="pain-grid">
+        <div class="pain-item">
+          <span class="step-num">01</span>
+          <h4>单向叙事</h4>
+          <p>展览只能“看”，观众没有可以动手参与的动作。</p>
+        </div>
+        <div class="pain-item">
+          <span class="step-num">02</span>
+          <h4>停留太短</h4>
+          <p>打卡拍照即走，缺少让人多留十分钟的理由。</p>
+        </div>
+        <div class="pain-item">
+          <span class="step-num">03</span>
+          <h4>传播断层</h4>
+          <p>机构想触达游戏世代，却没有可玩、可分享的入口。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 用户测试驱动的迭代 -->
+    <div class="process-block" data-reveal>
+      <h3 class="block-title">用户测试驱动的迭代</h3>
+      <div class="iter-list">
+        <div class="iter-item">
+          <p class="iter-quote">“不知道该干什么”</p>
+          <span class="iter-arrow">→</span>
+          <div class="iter-sol">
+            <h4>左上角任务卡</h4>
+            <p>目标 / 波次 / 剩余敌人，一眼读完</p>
+          </div>
+        </div>
+        <div class="iter-item">
+          <p class="iter-quote">“按键记不住”</p>
+          <span class="iter-arrow">→</span>
+          <div class="iter-sol">
+            <h4>右下角常驻键位</h4>
+            <p>射击、瞄准、换弹、冲刺直接标在界面</p>
+          </div>
+        </div>
+        <div class="iter-item">
+          <p class="iter-quote">“太难，撑不到后面”</p>
+          <span class="iter-arrow">→</span>
+          <div class="iter-sol">
+            <h4>5 波 + 12 发弹匣</h4>
+            <p>缩短单局，用三选一升级给正反馈</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 四个设计原则 -->
+    <div class="process-block" data-reveal>
+      <h3 class="block-title">四个设计原则</h3>
+      <div class="principle-grid">
+        <div class="principle-item">
+          <h4>易用性</h4>
+          <p>零教学开局：目标写在任务卡，键位常驻右下角，不用读说明。</p>
+        </div>
+        <div class="principle-item">
+          <h4>实用性</h4>
+          <p>一局有始有终：固定五波 + 撤离点，5–8 分钟给出完整胜负。</p>
+        </div>
+        <div class="principle-item">
+          <h4>成本控制</h4>
+          <p>低模 + 场景复用：低多边形资产、单张地图多波复用，普通电脑也流畅。</p>
+        </div>
+        <div class="principle-item">
+          <h4>用户体验</h4>
+          <p>恐怖降门槛：卡通僵尸代替写实血浆，紧张但不劝退，适合展陈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 200 字说明 -->
+  <section class="section" id="summary">
+    <div class="section-head" data-reveal>
+      <span class="section-index">05</span>
+      <h2 class="section-title">作品说明 · 200 字总结</h2>
+    </div>
+    <div class="summary-box" data-reveal>
+      <p class="summary-text">
+        《逃离 M+》是一款以香港 M+ 博物馆广场为舞台的第一人称波次生存游戏，玩家需击退五波卡通僵尸并抵达绿色撤离区。创作初衷源于对当下文化空间的观察——“到过”正被“拍到”取代，展览沦为单向观看。我们希望用游戏把“看”还原成“经历”，以身体行走与时间投入，重新建立人与地标的情感连接。通过零教学的四角界面、5–8 分钟的完整对局与卡通化处理降低恐怖门槛，让没进过 M+ 的人也能先“玩”过 M+ 的广场，让地标从背景变成记忆的入口。
+      </p>
+      <span class="summary-count">0 / 200 字</span>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-name">段宇潇 · Duan Yuxiao</span>
+      <span class="footer-course">ATB507 互动艺术与科技 · 香港岭南大学</span>
+      <span class="footer-year">© 2026</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script type="module" src="assets/vendor/model-viewer.min.js"></script>
+</body>
+</html>
