@@ -75,3 +75,22 @@
     });
   });
 })();
+
+// AR 按钮：iOS 用 Quick Look，非 iOS 设备点击时给出提示
+(function () {
+  var arLink = document.querySelector('a.ar-btn');
+  if (!arLink) return;
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+              (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isIOS) return;
+  arLink.addEventListener('click', function (e) {
+    e.preventDefault();
+    var box = arLink.closest('.model-ar');
+    var old = box.querySelector('.ar-tip');
+    if (old) old.remove();
+    var tip = document.createElement('p');
+    tip.className = 'ar-tip';
+    tip.textContent = '此 AR 预览仅支持 iPhone / iPad 的 Safari 浏览器';
+    box.appendChild(tip);
+  });
+})();
